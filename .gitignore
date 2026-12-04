@@ -1,0 +1,24 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build & Runtime artifacts
+*.exe
+*.out
+*.test
+gno-bin/
+dist/
+build/
+
+# Node / Web (Stage 5)
+node_modules/
+.env
+.env.local
+
+# Local keys & secrets (NEVER commit!)
+*.key
+*.pem
+keybase/
+secrets/
