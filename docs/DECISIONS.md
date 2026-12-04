@@ -46,3 +46,11 @@ All architectural, product, naming, and workflow decisions reviewed and approved
   - Initialize Git locally first; connect GitHub remote later.
   - Use subagents for parallel implementation and `code-review` skill checks.
 - **Rationale:** Keeps every stage auditable, reversible, and low-risk while maintaining clean Git history for judges.
+
+---
+
+### ADR-006: On-Chain Namespace — `cautio001`
+- **Date:** 2026-12-04
+- **Status:** Approved
+- **Decision:** Use `cautio001` as the planned `onyx-1` namespace (`gno.land/p/cautio001/attest`, `gno.land/p/cautio001/vesting`, `gno.land/r/cautio001/cautio`).
+- **Rationale:** Satisfies `r/gnoland/users/v1` rules (starts with ≥3 letters, ends with 3 digits, ≤20 chars) and avoids path rewrites during Stage 4 deployment.

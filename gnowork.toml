@@ -1,0 +1,5 @@
+# Cautio Gno workspace configuration
+members = [
+    "p/attest",
+    "p/vesting",
+]
