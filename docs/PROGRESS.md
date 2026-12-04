@@ -12,10 +12,10 @@
 | :---: | :--- | :--- | :---: | :--- |
 | **0** | Foundation, Tracking & Environment | `stage-0-foundation` | `DONE` | Git initialized, docs/tracking created, `gno`/`gnokey`/`gnodev` installed & verified |
 | **1** | Pure Packages (`p/attest`, `p/vesting`) | `stage-1-pure-packages` | `DONE` | `p/attest` (10 tests) & `p/vesting` (14 tests) built, code-reviewed, and passing |
-| **2** | Core Realm (`r/cautio`) | `stage-2-core-realm` | `PENDING` | Awaiting Stage 2 scope review |
+| **2** | Core Realm (`r/cautio`) | `stage-2-core-realm` | `DONE` | `r/cautio` built, code-reviewed, hardened, `gno lint` clean, 7/7 realm tests passing |
 | **3** | `gnoweb` UI & JSON Routes | `stage-3-gnoweb-ui` | `PENDING` | Awaiting Stage 3 scope review |
 | **4** | Onyx Testnet Deployment | `stage-4-testnet-deploy` | `PENDING` | Awaiting Stage 4 scope review |
-| **5** | Thin Static Web Verifier (`web/`) | `stage-5-web-verifier` | `PENDING` | Awaiting Stage 5 scope review |
+| **5** | Thin Static Web Verifier (`web/`) | `stage-5-web-verifier` | `PENDING` | Prototype UI in **Google Stitch** first before building `web/` |
 | **6** | Final Polish, Demo Video & Submission | `stage-6-submission` | `PENDING` | Awaiting Stage 6 scope review |
 
 ---
@@ -33,6 +33,14 @@
 - [x] **1.2** `p/vesting` (`gnomod.toml`, `vesting.gno`, `vesting_test.gno` — 14 unit tests passing, 128-bit overflow-safe math)
 - [x] **1.3** Dedicated Code Review subagent audit (fixed 2 critical `p/vesting` bugs + edge-case hardening across both packages)
 - [x] **1.4** Commit Stage 1 and merge `stage-1-pure-packages` into `main` (branch preserved)
+
+---
+
+## Stage 2 Sub-Stages (`stage-2-core-realm`)
+- [x] **2.1** State, `avl.Tree` indexes, and read-only value-copy views (`r/cautio/types.gno`, `r/cautio/state.gno`)
+- [x] **2.2** Crossing entrypoints, `chain/banker` escrow, optional arbitrator, and `chain.Emit` events (`r/cautio/cautio.gno`)
+- [x] **2.3** Integration tests + dedicated Code Review subagent audit (0 critical bugs, 8 hardening fixes + regression tests; `gno lint` & 31/31 `gno test` passing)
+- [x] **2.4** Commit Stage 2, merge `stage-2-core-realm` into `main` (branch preserved), and push to GitHub
 
 ---
 

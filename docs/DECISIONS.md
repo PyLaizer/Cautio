@@ -54,3 +54,19 @@ All architectural, product, naming, and workflow decisions reviewed and approved
 - **Status:** Approved
 - **Decision:** Use `cautio001` as the planned `onyx-1` namespace (`gno.land/p/cautio001/attest`, `gno.land/p/cautio001/vesting`, `gno.land/r/cautio001/cautio`).
 - **Rationale:** Satisfies `r/gnoland/users/v1` rules (starts with ≥3 letters, ends with 3 digits, ≤20 chars) and avoids path rewrites during Stage 4 deployment.
+
+---
+
+### ADR-007: Optional Arbitrator on Funded Pacts
+- **Date:** 2026-12-04
+- **Status:** Approved
+- **Decision:** Include an optional `arbitrator` address on `CreateFundedPact` (empty = mutual resolution via client `ApproveMilestone` or contractor `RefundMilestone`; set = arbitrator may call `ResolveDispute`).
+- **Rationale:** Prevents permanently locked milestone funds in disputed contracts while keeping trust-minimized defaults.
+
+---
+
+### ADR-008: Google Stitch UI Prototype Before Stage 5
+- **Date:** 2026-12-04
+- **Status:** Planned (Stage 5)
+- **Decision:** Before building the Stage 5 custom web frontend (`web/`), prototype and review the UI design in **Google Stitch** (via StitchMCP).
+- **Rationale:** Lets us align on the visual experience and user flow before writing frontend code.
