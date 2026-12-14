@@ -13,7 +13,7 @@
 | **0** | Foundation, Tracking & Environment | `stage-0-foundation` | `DONE` | Git initialized, docs/tracking created, `gno`/`gnokey`/`gnodev` installed & verified |
 | **1** | Pure Packages (`p/attest`, `p/vesting`) | `stage-1-pure-packages` | `DONE` | `p/attest` (10 tests) & `p/vesting` (14 tests) built, code-reviewed, and passing |
 | **2** | Core Realm (`r/cautio`) | `stage-2-core-realm` | `DONE` | `r/cautio` built, code-reviewed, hardened, `gno lint` clean, 7/7 realm tests passing |
-| **3** | `gnoweb` UI & JSON Routes | `stage-3-gnoweb-ui` | `PENDING` | Awaiting Stage 3 scope review |
+| **3** | `gnoweb` UI & JSON Routes | `stage-3-gnoweb-ui` | `DONE` | `render.gno`, `render_json.gno`, `render_test.gno` built, code-reviewed, `gno lint` clean, 37/37 tests passing |
 | **4** | Onyx Testnet Deployment | `stage-4-testnet-deploy` | `PENDING` | Awaiting Stage 4 scope review |
 | **5** | Thin Static Web Verifier (`web/`) | `stage-5-web-verifier` | `PENDING` | Prototype UI in **Google Stitch** first before building `web/` |
 | **6** | Final Polish, Demo Video & Submission | `stage-6-submission` | `PENDING` | Awaiting Stage 6 scope review |
@@ -41,6 +41,14 @@
 - [x] **2.2** Crossing entrypoints, `chain/banker` escrow, optional arbitrator, and `chain.Emit` events (`r/cautio/cautio.gno`)
 - [x] **2.3** Integration tests + dedicated Code Review subagent audit (0 critical bugs, 8 hardening fixes + regression tests; `gno lint` & 31/31 `gno test` passing)
 - [x] **2.4** Commit Stage 2, merge `stage-2-core-realm` into `main` (branch preserved), and push to GitHub
+
+---
+
+## Stage 3 Sub-Stages (`stage-3-gnoweb-ui`)
+- [x] **3.1** Native `gnoweb` Markdown UI (`r/cautio/render.gno`: `/`, `/new`, `/pact/:id`, `/verify/:hash`, `/user/:addr`, `<gno-columns>`, `<gno-form>`, `txLink`, integer progress bar, Markdown/code-span sanitization)
+- [x] **3.2** RFC 8259 JSON routes (`r/cautio/render_json.gno`: `/json/stats`, `/json/pact/:id`, `/json/verify/:hash`, `/json/user/:addr`)
+- [x] **3.3** Render tests & dedicated Code Review subagent audit (fixed 2 critical + 3 moderate + 3 minor findings; `gno lint` clean, 37/37 `gno test` passing)
+- [x] **3.4** Commit Stage 3, merge `stage-3-gnoweb-ui` into `main` (branch preserved), and push to GitHub
 
 ---
 
